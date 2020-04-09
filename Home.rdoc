@@ -8,7 +8,7 @@ The application functionality should satisfy the next use cases:
 * A functionality to add a new item should exist. This functionality consist on a form to upload an image (jpg, gif and png extensions of 320px x 320px size) and a description text (max chars 300).
 * All the actions of the application should be done without refreshing the page (sort, add, edit and delete) and saved immediately. On a page refresh action, it should be displayed the last state of the list.
 * State data should be stored in the backend. 
-== Technologies to use: 
+== Technologies to use
 === Frontend
 * Vanilla JavaScript with jQuery (or any other js library) with any plugin and html5, css3, sass or less. 
 * You CANNOT use a JavaScript Framework like: angularjs, react, riot, vue.js, etc. 
